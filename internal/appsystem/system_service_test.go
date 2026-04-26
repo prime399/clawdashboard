@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	appconfig "github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 func TestFormatBytes_AllRanges(t *testing.T) {

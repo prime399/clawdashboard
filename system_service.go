@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"time"
 
-	appsystem "github.com/mudrii/openclaw-dashboard/internal/appsystem"
+	appsystem "github.com/prime399/clawdashboard/internal/appsystem"
 )
 
 type SystemService = appsystem.SystemService

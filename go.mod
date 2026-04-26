@@ -1,4 +1,4 @@
-module github.com/mudrii/openclaw-dashboard
+module github.com/prime399/clawdashboard
 
 go 1.26
 

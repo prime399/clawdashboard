@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	appchat "github.com/mudrii/openclaw-dashboard/internal/appchat"
+	appchat "github.com/prime399/clawdashboard/internal/appchat"
 )
 
 type chatMessage = appchat.Message

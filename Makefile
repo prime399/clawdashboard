@@ -6,7 +6,7 @@ VERSION := $(shell cat VERSION 2>/dev/null || echo "dev")
 all: lint test build
 
 build:
-	go build -ldflags="-X github.com/mudrii/openclaw-dashboard.BuildVersion=$(VERSION)" -o $(BINARY) ./cmd/openclaw-dashboard
+	go build -ldflags="-X github.com/prime399/clawdashboard.BuildVersion=$(VERSION)" -o $(BINARY) ./cmd/openclaw-dashboard
 
 test:
 	go test -race -count=1 ./...

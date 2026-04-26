@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/mudrii/openclaw-dashboard/internal/appservice"
+	"github.com/prime399/clawdashboard/internal/appservice"
 )
 
 // fakeBackend records which methods were called and with what args.

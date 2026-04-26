@@ -1,6 +1,6 @@
 # TECHNICAL.md — OpenClaw Dashboard Internals
 
-> **Version:** 2026.4.8 · **Repo:** [github.com/mudrii/openclaw-dashboard](https://github.com/mudrii/openclaw-dashboard)
+> **Version:** 2026.4.8 · **Repo:** [github.com/prime399/clawdashboard](https://github.com/prime399/clawdashboard)
 >
 > This document covers architecture, data flow, and implementation details for developers and contributors. For features and quick start, see [README.md](README.md).
 
@@ -93,7 +93,7 @@ The refresh collector (`internal/apprefresh`, invoked by `openclaw-dashboard --r
 | `agents/*/sessions/sessions.json` | Session metadata (keys, tokens, context, model, timestamps) |
 | `agents/*/sessions/*.jsonl` + `.jsonl.deleted.*` | Per-message token usage and cost data |
 | `cron/jobs.json` | Cron job definitions, schedules, state, last run status |
-| `.git/` (via `git log`) | Last 5 commits (hash, message, relative time) |
+| `.git/` (recent commit metadata) | Last 5 commits (hash, message, relative time) |
 | Process table (`pgrep` + `ps`) | Gateway PID, uptime, RSS memory |
 
 ### Gateway Detection

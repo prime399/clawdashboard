@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	dashboard "github.com/mudrii/openclaw-dashboard"
+	dashboard "github.com/prime399/clawdashboard"
 )
 
 func main() {

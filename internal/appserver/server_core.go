@@ -13,9 +13,9 @@ import (
 	"sync"
 	"time"
 
-	appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
-	"github.com/mudrii/openclaw-dashboard/internal/appruntime"
-	appsystem "github.com/mudrii/openclaw-dashboard/internal/appsystem"
+	appconfig "github.com/prime399/clawdashboard/internal/appconfig"
+	"github.com/prime399/clawdashboard/internal/appruntime"
+	appsystem "github.com/prime399/clawdashboard/internal/appsystem"
 )
 
 const (

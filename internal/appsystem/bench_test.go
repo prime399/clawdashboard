@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	appconfig "github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 func BenchmarkGetJSON_CacheHit(b *testing.B) {

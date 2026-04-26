@@ -298,7 +298,7 @@ import (
 	"strings"
 	"testing"
 
-	appservice "github.com/mudrii/openclaw-dashboard/internal/appservice"
+	appservice "github.com/prime399/clawdashboard/internal/appservice"
 )
 
 // fakeBackend records which methods were called and with what args.
@@ -626,7 +626,7 @@ Insert between them:
 
 Add to the import block in `main.go`:
 ```go
-	appservice "github.com/mudrii/openclaw-dashboard/internal/appservice"
+	appservice "github.com/prime399/clawdashboard/internal/appservice"
 ```
 
 - [ ] **Step 4: Run the acceptance tests — they should still fail (no platform backend yet)**
@@ -1738,7 +1738,7 @@ import (
 	"strings"
 	"testing"
 
-	appservice "github.com/mudrii/openclaw-dashboard/internal/appservice"
+	appservice "github.com/prime399/clawdashboard/internal/appservice"
 )
 ```
 

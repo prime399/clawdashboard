@@ -5,7 +5,7 @@ Thanks for your interest in contributing!
 ## Quick Start
 
 ```bash
-git clone https://github.com/mudrii/openclaw-dashboard.git
+git clone https://github.com/prime399/clawdashboard.git
 cd openclaw-dashboard
 
 # Preferred repo commands

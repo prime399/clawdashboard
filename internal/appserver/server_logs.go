@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mudrii/openclaw-dashboard/internal/apprefresh"
+	"github.com/prime399/clawdashboard/internal/apprefresh"
 )
 
 type logEntry struct {

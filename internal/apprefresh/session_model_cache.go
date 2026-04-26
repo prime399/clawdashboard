@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	appsystem "github.com/mudrii/openclaw-dashboard/internal/appsystem"
+	appsystem "github.com/prime399/clawdashboard/internal/appsystem"
 )
 
 var fetchLiveSessionModels = fetchLiveSessionModelsCLI

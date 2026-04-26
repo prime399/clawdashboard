@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	"github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 func testServerWithCtxAndMockRefresh(t *testing.T, dir string, ctx context.Context) *Server {

@@ -3,7 +3,7 @@ package dashboard
 import (
 	"context"
 
-	appruntime "github.com/mudrii/openclaw-dashboard/internal/appruntime"
+	appruntime "github.com/prime399/clawdashboard/internal/appruntime"
 )
 
 func resolveDashboardDir(dir string) string {

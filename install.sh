@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # OpenClaw Dashboard Installer (Go binary)
 # Supports: macOS, Linux
-# Usage: curl -fsSL https://raw.githubusercontent.com/mudrii/openclaw-dashboard/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/prime399/clawdashboard/main/install.sh | bash
 
 set -euo pipefail
 
-REPO="https://github.com/mudrii/openclaw-dashboard"
+REPO="https://github.com/prime399/clawdashboard"
 INSTALL_DIR="${OPENCLAW_HOME:-$HOME/.openclaw}/dashboard"
 
 echo "🦞 OpenClaw Dashboard Installer"

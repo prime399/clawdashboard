@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	appserver "github.com/mudrii/openclaw-dashboard/internal/appserver"
+	appserver "github.com/prime399/clawdashboard/internal/appserver"
 )
 
 type Server struct {

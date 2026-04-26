@@ -19,10 +19,10 @@ migration-era benchmark notes.
 go test -v -count=1 ./...
 go test -race -v -count=1 ./...
 
-GOOS=darwin GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/mudrii/openclaw-dashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-darwin-amd64 ./cmd/openclaw-dashboard
-GOOS=darwin GOARCH=arm64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/mudrii/openclaw-dashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-darwin-arm64 ./cmd/openclaw-dashboard
-GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/mudrii/openclaw-dashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-linux-amd64 ./cmd/openclaw-dashboard
-GOOS=linux GOARCH=arm64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/mudrii/openclaw-dashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-linux-arm64 ./cmd/openclaw-dashboard
+GOOS=darwin GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/prime399/clawdashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-darwin-amd64 ./cmd/openclaw-dashboard
+GOOS=darwin GOARCH=arm64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/prime399/clawdashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-darwin-arm64 ./cmd/openclaw-dashboard
+GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/prime399/clawdashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-linux-amd64 ./cmd/openclaw-dashboard
+GOOS=linux GOARCH=arm64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/prime399/clawdashboard.BuildVersion=$(tr -d '\n' < VERSION | sed 's/^v//')" -o dist/openclaw-dashboard-linux-arm64 ./cmd/openclaw-dashboard
 ```
 
 ## Homebrew packaging
@@ -30,7 +30,6 @@ GOOS=linux GOARCH=arm64 CGO_ENABLED=0 go build -ldflags="-s -w -X github.com/mud
 Homebrew installs should be validated against the generated formula and release
 artifacts:
 
-- `brew install mudrii/tap/openclaw-dashboard`
 - first run seeds `~/.openclaw/dashboard`
 - `openclaw-dashboard --refresh`
 - `openclaw-dashboard --version`

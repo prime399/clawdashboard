@@ -1,6 +1,6 @@
 package dashboard
 
-import appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
+import appconfig "github.com/prime399/clawdashboard/internal/appconfig"
 
 type BotConfig = appconfig.BotConfig
 type ThemeConfig = appconfig.ThemeConfig

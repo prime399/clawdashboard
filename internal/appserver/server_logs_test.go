@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	appconfig "github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 func TestResolveSources_AliasAndExactMatch(t *testing.T) {

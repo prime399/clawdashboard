@@ -19,7 +19,7 @@ import (
 	"syscall"
 	"time"
 
-	appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	appconfig "github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 // SystemService collects host metrics and versions with TTL caching.

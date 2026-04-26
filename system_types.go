@@ -1,6 +1,6 @@
 package dashboard
 
-import appsystem "github.com/mudrii/openclaw-dashboard/internal/appsystem"
+import appsystem "github.com/prime399/clawdashboard/internal/appsystem"
 
 type SystemThresholds = appsystem.SystemThresholds
 type ThresholdPair = appsystem.ThresholdPair

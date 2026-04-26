@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	appconfig "github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 func newTestServer(t *testing.T) *Server {

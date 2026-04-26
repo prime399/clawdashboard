@@ -1,6 +1,6 @@
 # Implementation Plan: Live Log Tail & Error Feed Panel
 
-**Issue:** mudrii/openclaw-dashboard#14
+**Issue:** prime399/clawdashboard#14
 **Author:** agrr971
 **Status:** Open (enhancement)
 **Created:** 2026-04-09

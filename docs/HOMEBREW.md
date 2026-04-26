@@ -2,8 +2,7 @@
 
 `openclaw-dashboard` is packaged for Homebrew through a separate tap repository:
 
-- Tap repo: `mudrii/homebrew-tap`
-- Install command: `brew install mudrii/tap/openclaw-dashboard`
+- Tap repo: `prime399/homebrew-tap`
 
 ## How the tap is updated
 
@@ -21,7 +20,7 @@ The GitHub Actions release job expects:
 
 - `HOMEBREW_TAP_TOKEN`
 
-That token must be able to push to `mudrii/homebrew-tap`.
+That token must be able to push to `prime399/homebrew-tap`.
 
 ## Runtime layout
 

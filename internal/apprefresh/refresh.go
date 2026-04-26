@@ -17,7 +17,7 @@ import (
 	"sync"
 	"time"
 
-	appconfig "github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	appconfig "github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 // RunRefreshCollector generates data.json from OpenClaw's filesystem data.

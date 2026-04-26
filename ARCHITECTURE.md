@@ -58,7 +58,7 @@ Browser
 
 - `appconfig` owns config parsing and normalization.
 - `appruntime` owns path resolution, version detection, and Homebrew runtime seeding.
-- `apprefresh` owns data collection from OpenClaw sessions, crons, git history, and token logs.
+- `apprefresh` owns data collection from OpenClaw sessions, crons, recent commits, and token logs.
 - `appsystem` owns live host metrics and gateway/runtime probes.
 - `appchat` owns prompt construction and OpenAI-compatible gateway requests.
 - `appserver` owns HTTP routing, caching, rate limiting, refresh coordination, and log/error feed endpoints.

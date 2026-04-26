@@ -2,8 +2,6 @@
 
 A beautiful, zero-dependency command center for [OpenClaw](https://github.com/openclaw/openclaw) AI agents.
 
-![Dashboard Full View](screenshots/00-full-dashboard.png)
-
 ## Why This Exists
 
 When you run OpenClaw seriously — multiple agents, dozens of cron jobs, sub-agents spawning sub-agents, several Telegram groups and Whatsapp, Slack, and Discord channels, 10+ models, multiple agents and sub-agents — information gets scattered fast.
@@ -18,7 +16,7 @@ When you run OpenClaw seriously — multiple agents, dozens of cron jobs, sub-ag
 
 The only way to answer these was digging through log files, running CLI commands, and mentally stitching together a picture from 5 different sources. That friction adds up.
 
-**The solution:** a single local page that collects everything in one place — gateway health, costs, cron status, active sessions, sub-agent runs, model usage, git log — refreshed automatically, no login, no cloud, no external dependencies. Open a browser tab, get the full picture in seconds.
+**The solution:** a single local page that collects everything in one place — gateway health, costs, cron status, active sessions, sub-agent runs, model usage — refreshed automatically, no login, no cloud, no external dependencies. Open a browser tab, get the full picture in seconds.
 
 It's not trying to replace the OpenClaw CLI or Telegram interface. It's the at-a-glance overview layer that tells you whether everything is healthy and where your money and compute are going — so you can make decisions without hunting for data.
 
@@ -36,7 +34,7 @@ It's not trying to replace the OpenClaw CLI or Telegram interface. It's the at-a
 8. **📊 Token Usage & Cost** — Per-model breakdown with 7d/30d/all-time tabs, usage bars, totals
 9. **🤖 Sub-Agent Activity** — Sub-agent runs with cost, duration, status + token breakdown (7d/30d tabs)
 10. **📈 Charts & Trends** — Cost trend line, model cost breakdown bars, sub-agent activity — all pure SVG, 7d/30d toggle
-11. **🧩 Bottom Row** — Available models grid, skills list, git log
+11. **🧩 Bottom Row** — Available models grid and skills list
 12. **💬 AI Chat** — Ask questions about your dashboard in natural language, powered by your OpenClaw gateway
 
 ### Key Features
@@ -60,58 +58,38 @@ It's not trying to replace the OpenClaw CLI or Telegram interface. It's the at-a
 
 ## Quick Start
 
-### Homebrew (macOS / Linux)
-
-```bash
-brew install mudrii/tap/openclaw-dashboard
-```
-
-The Homebrew formula installs the binary and seeds a writable runtime directory at
-`~/.openclaw/dashboard` on first run.
-
-Homebrew upgrades preserve existing `config.json` and runtime `themes.json`, and
-refresh the package-managed `VERSION` file automatically so `openclaw-dashboard
---version` stays in sync with the installed formula.
-
-Then run:
-
-```bash
-openclaw-dashboard --refresh   # generate data.json
-openclaw-dashboard             # start server on http://localhost:8080
-```
-
 ### Pre-built Binary
 
 Download a release tarball — includes the binary plus runtime assets.
 
 ```bash
 # macOS (Apple Silicon)
-curl -L https://github.com/mudrii/openclaw-dashboard/releases/latest/download/openclaw-dashboard-darwin-arm64.tar.gz | tar xz
+curl -L https://github.com/prime399/clawdashboard/releases/latest/download/openclaw-dashboard-darwin-arm64.tar.gz | tar xz
 ./openclaw-dashboard --port 8080
 
 # macOS (Intel)
-curl -L https://github.com/mudrii/openclaw-dashboard/releases/latest/download/openclaw-dashboard-darwin-amd64.tar.gz | tar xz
+curl -L https://github.com/prime399/clawdashboard/releases/latest/download/openclaw-dashboard-darwin-amd64.tar.gz | tar xz
 ./openclaw-dashboard --port 8080
 
 # Linux (x86_64)
-curl -L https://github.com/mudrii/openclaw-dashboard/releases/latest/download/openclaw-dashboard-linux-amd64.tar.gz | tar xz
+curl -L https://github.com/prime399/clawdashboard/releases/latest/download/openclaw-dashboard-linux-amd64.tar.gz | tar xz
 ./openclaw-dashboard --port 8080
 
 # Linux (ARM64 / Raspberry Pi)
-curl -L https://github.com/mudrii/openclaw-dashboard/releases/latest/download/openclaw-dashboard-linux-arm64.tar.gz | tar xz
+curl -L https://github.com/prime399/clawdashboard/releases/latest/download/openclaw-dashboard-linux-arm64.tar.gz | tar xz
 ./openclaw-dashboard --port 8080
 ```
 
 Verify download integrity:
 ```bash
-curl -L https://github.com/mudrii/openclaw-dashboard/releases/latest/download/checksums-sha256.txt -o checksums-sha256.txt
+curl -L https://github.com/prime399/clawdashboard/releases/latest/download/checksums-sha256.txt -o checksums-sha256.txt
 shasum -a 256 -c checksums-sha256.txt
 ```
 
 ### One-Line Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mudrii/openclaw-dashboard/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/prime399/clawdashboard/main/install.sh | bash
 ```
 
 This will:
@@ -121,18 +99,6 @@ This will:
 4. Run initial data refresh
 5. Attempt to install and start the dashboard as a background service
 6. Print the local dashboard URL
-
-### Upgrading via Homebrew
-
-```bash
-brew upgrade mudrii/tap/openclaw-dashboard
-```
-
-After upgrading, verify the installed release with:
-
-```bash
-openclaw-dashboard --version
-```
 
 ### Running as a Background Service
 
@@ -164,13 +130,10 @@ openclaw-dashboard service status
 openclaw-dashboard service uninstall
 ```
 
-**Homebrew users** should use the built-in service commands above. The current tap
-does not define a `brew services` formula service.
-
 ### Build from Source
 
 ```bash
-git clone https://github.com/mudrii/openclaw-dashboard.git
+git clone https://github.com/prime399/clawdashboard.git
 cd openclaw-dashboard
 make build
 ./openclaw-dashboard --port 8080
@@ -187,10 +150,10 @@ docker run -p 8080:8080 -v ~/.openclaw:/home/dashboard/.openclaw openclaw-dashbo
 
 ```bash
 # Run directly
-nix run github:mudrii/openclaw-dashboard
+nix run github:prime399/clawdashboard
 
 # Dev shell (Go + tools)
-nix develop github:mudrii/openclaw-dashboard
+nix develop github:prime399/clawdashboard
 ```
 
 ## Themes
@@ -477,68 +440,6 @@ The chat panel requires:
 The chat is stateless — each question is sent directly to the gateway with a system prompt built from live `data.json`. No agent memory or tools bleed in.
 
 See [docs/CONFIGURATION.md](docs/CONFIGURATION.md) for full details.
-
-## Screenshots
-
-Full dashboard view — all sections at a glance:
-
-![Dashboard Full View](screenshots/00-full-page.png)
-
----
-
-### 🔔 Overview & System Health
-Real-time bot status, gateway uptime, memory usage, active session count, today's cost, all-time spend, projected monthly cost, and a per-model cost breakdown donut chart. Smart alert banners surface high costs, failed crons, and context overflows automatically.
-
-![Overview](screenshots/01-overview.png)
-
----
-
-### 📈 Charts & Trends
-Three always-visible SVG charts with 7d/30d toggle: cost trend over time, per-model cost breakdown bars, and sub-agent activity volume. No external chart libraries — pure inline SVG.
-
-![Charts & Trends](screenshots/02-charts-trends.png)
-
----
-
-### ⏰ Cron Jobs
-All scheduled jobs with status badges (active/idle/error), schedule expression, last run time, next run, duration, and the model used. At-a-glance view of your automation health.
-
-![Cron Jobs](screenshots/03-cron-jobs.png)
-
----
-
-### 📡 Active Sessions + Agent Hierarchy Tree
-Live sessions with model, type badges (DM / group / subagent), context usage %, and token count. Above the session list: a visual agent hierarchy tree showing parent → sub-agent → sub-sub-agent relationships with live/idle status and trigger labels — updated every refresh.
-
-![Active Sessions](screenshots/04-active-sessions.png)
-
----
-
-### 📊 Token Usage & Cost
-Per-model token and cost breakdown with 7d / 30d / all-time tabs. Includes input tokens, output tokens, cache reads, and total cost per model — sortable at a glance.
-
-![Token Usage](screenshots/05-token-usage.png)
-
----
-
-### 🤖 Sub-Agent Activity
-All sub-agent runs with cost, duration, status, and token breakdown. Separate 7d/30d tabs. Useful for tracking which tasks spawn the most agents and where spend is concentrated.
-
-![Sub-Agent Activity](screenshots/06-subagent-activity.png)
-
----
-
-### 🧩 Available Models, Skills & Git Log
-Quick reference panel showing all configured models, active skills, and the last 5 git commits from your OpenClaw workspace — so you always know what's deployed.
-
-![Models Skills Git](screenshots/07-models-skills-git.png)
-
----
-
-### ⚙️ Agent & Model Configuration
-Full agent setup at a glance: model routing chain (primary → fallbacks), sub-agent routing by purpose (General / Dev+Coding / Work), agent details table with per-agent fallbacks, agent bindings with resolved group names, runtime config (compaction, memory flush), and subagent limits (max depth, max children/agent).
-
-![Agent Config](screenshots/08-agent-config.png)
 
 ## Uninstall
 

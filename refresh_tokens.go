@@ -3,7 +3,7 @@ package dashboard
 import (
 	"time"
 
-	apprefresh "github.com/mudrii/openclaw-dashboard/internal/apprefresh"
+	apprefresh "github.com/prime399/clawdashboard/internal/apprefresh"
 )
 
 func bucketsToList(m map[string]*tokenBucket) []tokenUsageEntry {

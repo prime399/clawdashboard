@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mudrii/openclaw-dashboard/internal/appconfig"
+	"github.com/prime399/clawdashboard/internal/appconfig"
 )
 
 func TestGetLatestVersionCached_ConcurrentCalls_NoRace(t *testing.T) {

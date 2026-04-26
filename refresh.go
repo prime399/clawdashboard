@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	apprefresh "github.com/mudrii/openclaw-dashboard/internal/apprefresh"
+	apprefresh "github.com/prime399/clawdashboard/internal/apprefresh"
 )
 
 type tokenBucket = apprefresh.TokenBucket

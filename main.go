@@ -17,8 +17,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mudrii/openclaw-dashboard/internal/appruntime"
-	"github.com/mudrii/openclaw-dashboard/internal/appservice"
+	"github.com/prime399/clawdashboard/internal/appruntime"
+	"github.com/prime399/clawdashboard/internal/appservice"
 )
 
 //go:embed web/index.html

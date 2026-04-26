@@ -19,7 +19,7 @@ builds:
       - amd64
       - arm64
     ldflags:
-      - -s -w -X github.com/mudrii/openclaw-dashboard.BuildVersion={{ .Version }}
+      - -s -w -X github.com/prime399/clawdashboard.BuildVersion={{ .Version }}
 
 archives:
   - formats: [tar.gz]
@@ -52,12 +52,12 @@ changelog:
 
 brews:
   - repository:
-      owner: mudrii
+      owner: prime399
       name: homebrew-tap
       branch: main
       token: "{{ .Env.HOMEBREW_TAP_TOKEN }}"
     directory: Formula
-    homepage: "https://github.com/mudrii/openclaw-dashboard"
+    homepage: "https://github.com/prime399/clawdashboard"
     description: "Real-time monitoring dashboard for OpenClaw AI gateway"
     license: "MIT"
     install: |

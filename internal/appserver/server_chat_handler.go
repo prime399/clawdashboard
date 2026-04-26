@@ -10,7 +10,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	appchat "github.com/mudrii/openclaw-dashboard/internal/appchat"
+	appchat "github.com/prime399/clawdashboard/internal/appchat"
 )
 
 // handleChat handles the AI chat endpoint.
