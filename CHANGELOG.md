@@ -29,14 +29,14 @@
 
 ### Merged pull requests
 
-- [#19](https://github.com/prime399/clawdashboard/pull/19) by [@SweetSophia](https://github.com/prime399) — consolidate escaping helpers for consistent HTML escaping
-- [#20](https://github.com/prime399/clawdashboard/pull/20) by [@SweetSophia](https://github.com/prime399) — use `structuredClone` for state snapshots with safe fallback
-- [#21](https://github.com/prime399/clawdashboard/pull/21) by [@SweetSophia](https://github.com/prime399) — reduce lock churn in latest-version cache refresh
-- [#22](https://github.com/prime399/clawdashboard/pull/22) by [@SweetSophia](https://github.com/prime399) — preserve refresh shutdown semantics safely
+- [#19](https://github.com/prime399/clawdashboard/pull/19) by [@prime399](https://github.com/prime399) — consolidate escaping helpers for consistent HTML escaping
+- [#20](https://github.com/prime399/clawdashboard/pull/20) by [@prime399](https://github.com/prime399) — use `structuredClone` for state snapshots with safe fallback
+- [#21](https://github.com/prime399/clawdashboard/pull/21) by [@prime399](https://github.com/prime399) — reduce lock churn in latest-version cache refresh
+- [#22](https://github.com/prime399/clawdashboard/pull/22) by [@prime399](https://github.com/prime399) — preserve refresh shutdown semantics safely
 
 ### Thanks
 
-- Thanks [@SweetSophia](https://github.com/prime399) for the merged improvements in [#19](https://github.com/prime399/clawdashboard/pull/19), [#20](https://github.com/prime399/clawdashboard/pull/20), [#21](https://github.com/prime399/clawdashboard/pull/21), and [#22](https://github.com/prime399/clawdashboard/pull/22).
+- Thanks [@prime399](https://github.com/prime399) for the merged improvements in [#19](https://github.com/prime399/clawdashboard/pull/19), [#20](https://github.com/prime399/clawdashboard/pull/20), [#21](https://github.com/prime399/clawdashboard/pull/21), and [#22](https://github.com/prime399/clawdashboard/pull/22).
 - Thanks [@agrr971](https://github.com/agrr971) for opening [#14](https://github.com/prime399/clawdashboard/issues/14) and documenting the diagnostics use case clearly enough to drive implementation.
 
 ---
@@ -82,4 +82,3 @@
 - **L3: npm registry response cap tightened** — `io.LimitReader` in `FetchLatestNpmVersion` reduced from 1 MiB to 64 KiB; sufficient for any npm metadata response
 
 ---
-
